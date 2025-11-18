@@ -1,0 +1,63 @@
+#sixth-frame{
+    display: flex;
+    justify-content: center;
+    padding-top: 10.875rem;
+    padding-bottom: 6.25rem;
+}
+
+.sixth-frame-content{
+    display: flex;
+    
+    background-image: linear-gradient(45deg,  #13302C , #3B9689);
+    border-radius: 55px;
+    min-height: 414px;
+    position: relative;
+    max-width: 1300px;
+    width: 90%;
+    padding:5rem 3.1rem;
+}
+
+.sixth-frame-texts{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 55%;
+}
+
+.texts-p{
+    display: flex;
+    flex-direction: column;
+    gap: 1.175rem;
+    
+}
+
+.texts-p>p:first-child{
+    font-size: 3rem;
+    line-height: 3.3rem;
+    color: #FFFFFF;
+}
+.texts-p>p:last-child{
+    font-size: 1.75rem;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.sixth-frame-image>img{
+    position:absolute;
+    top: -138px;
+    right: 40px;
+}
+
+
+@media(max-width:600px){
+
+    .sixth-frame-content{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sixth-frame-image>img{
+         position: static; 
+         align-self: flex-start;
+           }
+}

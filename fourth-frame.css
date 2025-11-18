@@ -1,0 +1,113 @@
+#fourth-frame{
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 17.39vh;
+    padding-bottom: 10.32vh;
+}
+
+.fourth-frame-texts{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+}
+
+.fourth-frame-texts>p:first-child{
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 3rem;
+    letter-spacing: -2%;
+    text-align: center;
+}
+
+.fourth-frame-texts>p:nth-child(2){
+    font-size: 1.75rem;
+    line-height: 1.75rem;
+    color: rgba(121, 121, 121, 1);
+}
+
+/* ....images-section.... */
+
+.fourth-frame-images{
+    display: flex;
+    gap: 10px;
+    margin-left:3vw;
+    flex-wrap: wrap;
+}
+/* .................for-hover-effect............... */
+.one{
+    transition: all ease 0.5s;
+    position: relative;
+    display: flex;
+}
+
+.two{
+    transition: all ease 0.5s;
+}
+.three{
+    transition: all ease 0.5s;
+}
+/* effect-for-image-one */
+.one:hover{
+    transform:scaleX(1.3)  translatex(60px);
+    
+}
+
+.one:hover +.two{
+   transform: scalex(0.75) translatex(120px);
+}
+
+.one:hover +.two +.three{
+    transform: scalex(0.9) translatex(20px);
+ }
+
+ .one:hover::before{
+    content: "A Journey To Gentle Luxury";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color:white;
+    background-color: rgba(0,0,0,0.3);
+ }
+
+ /* effect-for-image-two  */
+
+ .two:hover{
+    transform:scaleX(1.3)  translatex(0px);
+ }
+
+.two:hover +.three{
+   transform: scalex(0.85) translatex(20px);
+}
+
+.two:hover .one{
+    transform: scalex(0.75) translatex(-120px);
+ }
+
+.two:hover::before{
+    content: "Sustainably Sourced Ingredients";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color:white;
+    background-color: rgba(0,0,0,0.3);
+ }

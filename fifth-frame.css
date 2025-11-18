@@ -1,0 +1,55 @@
+#fifth-frame{
+    display: flex;
+    flex-direction: column;
+    gap: 4.8rem;
+    align-items: center;
+    padding: 7.5rem 0 6.25rem 0;
+}
+
+.fifth-frame-texts{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+}
+
+.fifth-frame-texts>p:first-child{
+    font-size: 3rem;
+    line-height: 3rem;
+    font-weight: 500;
+}
+
+.fifth-frame-texts>p:nth-child(2){
+     font-size: 1.5rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+}
+
+.fifth-frame-texts>p:nth-child(3){
+     font-size: 1.5rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+    color: #797979;
+}
+
+/* -------------------Image-box-styles----------- */
+
+.fifth-frame-images{
+    display: flex;
+    width: 100vw;
+    gap: 2rem;
+    justify-content: center;
+    border-radius: 28px;
+    overflow: hidden;
+}
+
+.man{
+    border-radius: 28px;
+    overflow: hidden;
+    min-width: 395px;
+    overflow: hidden;
+}
+
+.smiling , .latina{
+    height: 492px;
+}
